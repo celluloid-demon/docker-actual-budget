@@ -1,0 +1,7 @@
+services:
+  actual_server:
+    image: docker.io/actualbudget/actual-server:26.3.0
+    ports:
+      - ${PORT:-5006}:5006
+    volumes:
+      - ${VOLUMES}/actual-data:/data
